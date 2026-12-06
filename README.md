@@ -1,80 +1,69 @@
 <h1 align="center">Hi 👋, I'm Tanish Rajput</h1>
-<h3 align="center">AI Engineer focused on designing agentic AI systems and architectures from first principles.</h3>
+<h3 align="center">AI Engineer · Voice Agents & Agentic Systems</h3>
+<p align="center"><i>LLM systems that outlast the demo — orchestration over wrappers.</i></p>
+<p align="center">Open to high-impact AI opportunities — <a href="mailto:tanishrajput9@gmail.com">tanishrajput9@gmail.com</a></p>
 
-- Working with **LLMs**, **RAG**, **Agentic AI**, and **Multi-Agent frameworks**.  
+---
 
-- Exploring **AI agent architectures**, their inner workings, and **multi-agent systems**
+## About
 
-- Open to **building** and **collaborating** on **high-impact AI products** 
+- AI Engineer @ **[QualtechEdge](https://www.qualtechedge.ai)**
+- Previously: Software Engineer Intern @ **[Microsoft](https://www.microsoft.com/en-in)**
 
-- Connect : **tanishrajput9@gmail.com**
+📍 Noida, India · [tanish.website](https://www.tanish.website)
 
-- [Visit my website](https://tanish.website)
+## Connect
 
-<h3 align="left">Connect with me:</h3>
-<table>
-  <tr>
-    <td>
-      <a href="https://linkedin.com/in/tr26" target="_blank">
-        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-      </a>
-    </td>
-    <td>
-      <a href="https://www.leetcode.com/tanish6" target="_blank">
-        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://linkedin.com/in/tr26" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/tanishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-111111?style=flat&logo=github&logoColor=white" /></a>
+  <a href="https://www.leetcode.com/tanish6" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" /></a>
+  <a href="mailto:tanishrajput9@gmail.com"><img src="https://img.shields.io/badge/Email-C4614A?style=flat&logo=gmail&logoColor=white" /></a>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanishra&label=Profile%20views&color=0e75b6&style=flat" alt="tanishra" /> </p>
+## Stack
 
-<div align="center">
-  <h3>🛠️ Languages and Tools</h3>
+**Agentic & Voice AI**
 
-  <a href="https://aws.amazon.com/" target="_blank">
-    <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
-  </a>
-  <a href="https://cloud.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  </a>
-  <a href="https://www.postman.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  </a>
-  <a href="https://pytorch.org/" target="_blank">
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepAgents-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LiveKit-002CF2?style=flat&logo=livekit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sarvam%20AI-7C3AED?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/ElevenLabs-111111?style=flat&logo=elevenlabs&logoColor=white" />
+  <img src="https://img.shields.io/badge/PipeCat-4F46E5?style=flat&logoColor=white" />
+</p>
 
-  <a href="https://www.langchain.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LangChain-0FA958?style=flat&logo=chainlink&logoColor=white" />
-  </a>
-  <a href="https://langchain-ai.github.io/langgraph/" target="_blank">
-    <img src="https://img.shields.io/badge/LangGraph-121212?style=flat&logo=graphql&logoColor=white" />
-  </a>
-  <a href="https://smith.langchain.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LangSmith-FF4B4B?style=flat&logo=datadog&logoColor=white" />
-  </a>
+**Backend & Infra**
 
-  <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation" target="_blank">
-    <img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat&logo=semanticweb&logoColor=white" />
-  </a>
-  <a href="https://en.wikipedia.org/wiki/Intelligent_agent" target="_blank">
-    <img src="https://img.shields.io/badge/Agentic%20AI-000000?style=flat&logo=openai&logoColor=white" />
-  </a>
-  <a href="https://modelcontextprotocol.io/" target="_blank">
-    <img src="https://img.shields.io/badge/MCP-FF1493?style=flat&logo=protocols&logoColor=white" />
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Langfuse-111111?style=flat&logo=langfuse&logoColor=white" />
+</p>
 
-</div>
+**Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Cursor-111111?style=flat&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Devin-1E40AF?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Opencode-F9AB00?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tanishra&label=Profile%20views&color=C4614A&style=flat" alt="tanishra" />
+</p>
