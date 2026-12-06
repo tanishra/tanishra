@@ -9,6 +9,9 @@
 
 - AI Engineer @ **[QualtechEdge](https://www.qualtechedge.ai)**
 - Previously: Software Engineer Intern @ **[Microsoft](https://www.microsoft.com/en-in)**
+- Building **production AI agents** — LangGraph, Google ADK, MCP, Multi-agent
+- Where most demos die: **evals, latency, observability** — Voice agents, LLM infra
+- Open to **collaborating on high-impact AI products**
 
 📍 Noida, India · [tanish.website](https://www.tanish.website)
 
